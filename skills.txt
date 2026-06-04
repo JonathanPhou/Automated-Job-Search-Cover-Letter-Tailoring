@@ -1,0 +1,44 @@
+Programming:
+
+-Python
+-SQL
+-R
+-Git
+
+Machine Learning:
+
+-scikit-learn
+-K-means
+-Principal Component Analysis (PCA)
+-Neural Networks (NN) & Convolutional Neural Networks (CNN)
+-Logistic Regression
+-Random Forest
+-XGBoost
+-K Fold and Leave One Group Out Cross Validation
+-Transformers for LLMs
+
+AI & Generative AI:
+
+-LangChain
+-Hugging Face
+-Retrieval-Augmented Generation (RAG)
+-Prompt Engineering
+-Pydantic
+
+Data Analysis & Visualisation:
+
+-NumPy
+-Pandas
+-Plotly
+-Ipywidgets
+
+Software Development:
+
+-REST APIs
+-GraphQL
+-Web Scraping (BeautifulSoup)
+-Version Control (Git)
+
+Additional Experience:
+- Used SQL to analyse datasets
+- Used Power BI to explore supermarket trends

@@ -1,0 +1,34 @@
+Cover Letter Template:
+
+Structure:
+- Start with "To whom this may concern"
+- Introduction
+- Two body paragraphs
+- Conclusion
+
+In terms of the content (from Introduction to Conclusion), there should only be 4 paragraphs, with each paragraph being at the minimum 3 sentences long.
+
+Introduction:
+- Mention current degree status (recent Engineering Science graduate at University Of Auckland) and desire to apply for specific role {Job Name} at {Company}
+- Mention my current interests of using either data/ML or AI/RAG Systems i.e., technical skills to solve real world problems
+- Mention what I did for my current studies (data cleaning, explanatory data analysis, model development, LLMs) -> can link to projects briefly
+- Mention that you're drawn to their goal (whatever it is of using AI/DS/ML to make a difference)
+- Mention desire of collaborating if collaboration is important and valued at the company
+
+Two body paragraphs:
+- Ensure that you only talk about one project in each body paragraph
+- At the end of each paragraph, mention what I've gained
+
+Conclusion:
+- Mentioned that I'm excited by the opportunity to join and contribute by: (whatever I do at the company)
+- Mention that you're keen to develop your skills while working in a collaborative environment (add the collaborative environment part if collaboration is important)
+- Add a Thank you
+- Add "Kind Regards \n Jonathan Phou" at the end, after the conclusion.
+
+Notes:
+- Emphasise technical tools, workflows, and outcomes
+- Focus on projects most aligned with the job description
+- Only focus on the paragraphs (no need to add headers such as "Introduction" or "Body Paragraph" etc before the paragraphs)
+
+IMPORTANT NOTE: 
+- Second body paragraph should mention use of SQL and PowerBI of using SQL to analyse datasets and PowerBI to explore supermarket trends (one sentence)

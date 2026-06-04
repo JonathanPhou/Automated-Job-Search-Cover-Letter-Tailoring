@@ -1,0 +1,19 @@
+1. Built an AI-assisted job search and CV tailoring pipeline using LangChain & HuggingFace
+-Scraped SEEK Job listings using SSR Redux State to get the job list
+-Used DevTools to inspect how the server fetches the data and replicated the GraphQL API call to fetch the full job descriptions
+-Implemented a staged filtering pipeline by filtering jobs by their titles using specific keywords
+-Read the jobs that passed the screening test descriptions using a Hugging Face LLM in LangChain and returned a Boolean if the job was relevant with Pydantic
+-Tailored CV to the jobs that passed both screening test
+
+2. Produced a model that detects defective regions from a 3D Scanning Acoustic Microscopy Scan in Lithium-ion batteries
+-Re-arranged the scan data using NumPy and visualised the data with an interactive bar using Plotly + Ipywidgets
+-Preprocessed that data by removing early time recordings consisting of noise
+-Built a Machine Learning pipeline within scikit-learn which: standardised the dataset, reduced dimensions using PCA and then trained using Random Forest or Logistic Regression
+-Wrapped the pipeline with a Leave-One-Group-Out cross validation framework using manually segmented regions
+-Models achieved a 98% average AUC
+
+3. Developed a local chatbot prototype using HuggingFace, and explored practical applications of RAG  
+-Implemented a looping workflow to allow the LLM to remember past conversations
+-Gave the LLM a specific keyword that ends the conversation to start new ones
+-Generated sample documents such as hybrid vs remote work productivity, financial reports, and renewable energy market analysis and query the model to retrieve relevant insights
+

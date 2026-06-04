@@ -1,0 +1,47 @@
+Start with:
+To whom this may concern,
+
+Paragraph 1: Introduction
+
+-Mention that I am a recent Engineering Science graduate from the University of Auckland.
+-Mention that I am applying for the {Job Name} role at {Company}.
+-Mention my interest in using data science, machine learning, analytics, or AI to solve real-world problems.
+-Briefly connect my studies to data cleaning, exploratory data analysis, model development, and AI/LLM tools.
+-Mention why I am interested in the company or role, based on the job summary.
+
+Paragraph 2: Body Paragraph 1
+
+-MUST only discuss Project 1 (but don't say "Project 1", just say "In one of my project ...")
+-Emphasise technical tools, workflows, and measurable outcomes.
+-Connect the project to the job requirements.
+-Do not claim that the project was conducted in the same industry as the role unless explicitly stated.
+-End by explaining what I gained from the project.
+
+Paragraph 3: Body Paragraph 2
+
+-MUST only discuss Project 2 (but don't say "Project 2", just say "In another one of my project ...")
+-Emphasise technical tools, workflows, and measurable outcomes.
+-Connect the project to the job requirements.
+-Do not claim that the project was conducted in the same industry as the role unless explicitly stated.
+-Include one separate sentence mentioning my experience using SQL to analyse datasets and Power BI to explore supermarket trends and what I've gained from it. Do not imply that this experience was part of Project 1.
+-End by explaining what I gained from the project.
+
+Paragraph 4: Conclusion
+
+-Mention that I am excited by the opportunity to contribute to {Company}.
+-Mention how I could contribute to the role using my data, machine learning, analytics, or AI skills.
+-Mention that I am keen to continue developing my skills in a collaborative environment.
+-Thank the reader for their time and consideration.
+-The final two lines of the cover letter must be exactly:
+ "\n"
+ Kind Regards,
+ Jonathan Phou.
+
+Strict Formatting Rules:
+
+-Do not include headings such as “Introduction”, “Body Paragraph”, or “Conclusion”.
+-The cover letter must have exactly 4 paragraphs after “To whom this may concern,”.
+-Each paragraph must have at least 3 sentences.
+-Body Paragraph 1 must discuss about Project 1 while Body Paragraph 2 must only discuss about Project 2.
+-Do not invent skills, experience, companies, or achievements.
+-Use a professional but natural graduate-level tone.

@@ -1,0 +1,6 @@
+For Data Analyst / Data Scientist / Machine Learning roles:
+Return [2, 1]
+
+For AI / LLM / Generative AI roles:
+Return [3, 2]
+

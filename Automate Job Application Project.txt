@@ -1,0 +1,18 @@
+	
+Goal: Familiarise myself with AI agents while also trying to maximise the number of relevant jobs I apply to (minimise the number of jobs missed due to laziness of going on job application platforms + tailoring CV)
+
+How? What's the pipeline going to look like? (Not really familiar with what package needs to be used but describe the process)
+
+-> First somehow give the AI Agent access to maybe URLs of job application sites (LinkedIn, Seek, Indeed)?
+
+e.g. https://nz.seek.com/Data-Scientist-jobs/in-All-Australia
+
+Note: For LinkedIn, I need to log in to search for job listings so worry about Linkedin later.
+
+-> Then maybe webscrape the first few pages of Seek/Indeed (clicking on a specific job changes the url) but maybe if I webscrape the pages, the job description will be in a subtree? idk have to test?
+
+-> Feed the relevant text description + Current CV to model and ask it to tailor current CV to the company 
+
+-> Take the models output, copy + paste it to canva and from there, download + save to a google cloud? (If I can't do this then maybe save everything on a google doc (less automated though).
+
+-> From there, match the current job with the current file and apply? (for this step its better for me to validate before applying just in case anything goes wrong).
